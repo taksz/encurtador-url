@@ -166,7 +166,7 @@ A autenticação é HTTP Basic: usuário e senha vão em cada requisição, por 
 O projeto está publicado em https://encurtador-url-amgn.onrender.com usando este procedimento. Para qualquer pessoa usar o encurtador pelo navegador, sem instalar nada, o projeto precisa estar hospedado. O repositório já traz o arquivo `render.yaml` na raiz, que descreve o serviço para o [Render](https://render.com) (plano grátis, roda Python):
 
 1. Crie uma conta no Render e escolha **New > Blueprint**.
-2. Conecte o repositório `portfolio-dados`. O Render lê o `render.yaml` e propõe o serviço `encurtador-url`.
+2. Conecte o repositório `encurtador-url`. O Render lê o `render.yaml` e propõe o serviço `encurtador-url`.
 3. Confirme. Em alguns minutos o site fica no ar em um endereço `https://encurtador-url-xxxx.onrender.com`.
 
 Variáveis de ambiente que o projeto reconhece:
